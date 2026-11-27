@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Conversor de temperatura y estado del agua</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="contenedor">
+
+        <header class="encabezado">
+            <h1>Temperatura y estado del agua</h1>
+            <p>Escribe una temperatura en grados centígrados. Te la convierto a Fahrenheit y te digo en qué estado está el agua.</p>
+        </header>
+
+        <section class="panel">
+            <div class="formulario">
+                <label for="temperatura">Temperatura en °C</label>
+                <div class="fila">
+                    <input type="number" id="temperatura" placeholder="Ej: 25" step="any" autofocus>
+                    <button id="btnConvertir" type="button">Convertir</button>
+                </div>
+                <p id="error" class="error" role="alert"></p>
+            </div>
+
+            <div id="resultado" class="resultado oculto" aria-live="polite">
+                <div class="dato">
+                    <span class="dato-titulo">Fahrenheit</span>
+                    <span id="fahrenheit" class="dato-valor">--</span>
+                </div>
+                <div id="estadoCaja" class="estado">
+                    <span class="dato-titulo">Estado del agua</span>
+                    <span id="estado" class="estado-nombre">--</span>
+                    <span id="descripcion" class="estado-desc"></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="referencia">
+            <h2>Gráfica de referencia</h2>
+            <img src="grafica.png" alt="Gráfica de enfriamiento del agua: gas, condensación a 100 °C, líquido, solidificación a 0 °C y sólido">
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
